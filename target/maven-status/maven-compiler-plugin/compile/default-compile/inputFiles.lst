@@ -1,0 +1,13 @@
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\App.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\controllers\DashboardController.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\controllers\LoginController.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\controllers\PatientFormController.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\controllers\PredictionsController.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\dao\MongoConnection.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\dao\PatientRepository.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\dao\UserRepository.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\model\Patient.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\model\User.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\security\Passwords.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\service\AuthService.java
+C:\Users\Aadrit\Downloads\ai based medical disease prevention system\src\main\java\com\medpred\service\PredictionService.java
